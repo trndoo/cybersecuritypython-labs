@@ -360,7 +360,6 @@ def demo() -> None:
     admin.grant_permission("manage_users")
     admin.grant_permission("delete_logs")
     admin.revoke_permission("delete_logs")  # одразу забираємо
-    print(admin)
     print("manage_users:", admin.has_permission("manage_users"))  # True
     print("delete_logs :", admin.has_permission("delete_logs"))  # False
 

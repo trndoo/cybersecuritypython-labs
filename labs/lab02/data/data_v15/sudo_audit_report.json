@@ -1,6 +1,6 @@
 {
   "source_file": "C:\\Users\\hp\\Desktop\\ПСМ\\cybersecuritypython-labs\\labs\\lab02\\data\\data_v15\\sudo.log",
-  "generated_at": "2026-10-15T20:39:34+00:00",
+  "generated_at": "2026-10-16T05:58:59+00:00",
   "alert_patterns": [
     "chmod 777",
     "nc",
