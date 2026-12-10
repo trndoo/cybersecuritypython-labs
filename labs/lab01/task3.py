@@ -14,7 +14,6 @@ print("Група:", GROUP_NAME)
 print("Варіант:", VARIANT_NUMBER)
 print("-" * 40)
 
-VARIANT_NUMBER = 15
 HASH_ALGORITHM = "sha1"
 MIN_PASSWORD_LENGTH = 9
 
@@ -36,8 +35,6 @@ users_to_register = (
     ("hybrid_dev", "Hybr1dSystem@Dev"),
     ("key_manager", "K3yManager#2023"),
     ("tutor_bot", "Tut0rBot@Secure1"),
-    ("", "RTTGduuehs@13xbama"),
-    ("RTTGduuehs@13xbama", ""),
 )
 
 
@@ -63,11 +60,13 @@ def generate_hash(password: str, salt: str = "00000") -> str:
 
 
 def create_user(username: str, password: str):
-    # створення користувача: якщо логіна немає, повертає None без хешування.
-    # хешування виконується з персональною сіллю.
-    if not username or not username.strip():
-        return None, None
-    return username, generate_hash(password, PERSONAL_SALT)
+      # створення користувача: якщо логіна немає, повертає None без хешування.
+      # хешування виконується з персональною сіллю.
+      if not username or not username.strip():
+         return None, None
+      if not password:              # новий рядок
+          return None, None         # новий рядок
+      return username, generate_hash(password, PERSONAL_SALT)
 
 
 def create_users(users_list: tuple) -> None:
